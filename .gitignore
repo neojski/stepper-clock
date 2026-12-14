@@ -1,2 +1,6 @@
 credentials.c
 build
+pcb/fp-info-cache
+pcb/pcb2-backups/
+pcb/*-bak
+pcb/*.kicad_prl
